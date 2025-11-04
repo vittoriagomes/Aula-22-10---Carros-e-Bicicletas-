@@ -1,0 +1,31 @@
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #080808;
+  color: #f8f5f5;
+}
+section{
+    margin: 20px;
+padding: 20px;
+}
+.botao {
+  background-color: #ebcf6b; /* cor de fundo */
+  color: white;              /* cor do texto */
+  padding: 12px 24px;        /* espaçamento interno */
+  border: none;              /* remove borda padrão */
+  border-radius: 50px;       /* deixa o botão bem arredondado */
+  font-size: 16px;           /* tamanho da fonte */
+  cursor: pointer;           /* mostra o cursor de "mãozinha" */
+  transition: 0.3s;          /* animação suave */
+}
+
+.botao:hover {
+  background-color: #efc210; /* cor quando passa o mouse */
+}
+.laranja {
+  color: rgb(245, 198, 44); /* Muda a cor da palavra */
+}
